@@ -1,0 +1,9 @@
+n	kind	utc	idea	data	pass_mark	result	note
+1	plan	2026-12-24 17:39:58Z	Noise strategy 1	random numbers, seed 2026, year 1	t above 1.645		
+1	result	2026-12-24 17:39:58Z				fail	
+2	plan	2026-12-24 17:39:58Z	Noise strategy 2	random numbers, seed 2026, year 1	t above 1.645		
+2	result	2026-12-24 17:39:58Z				fail	
+3	plan	2026-12-24 17:39:58Z	Noise strategy 18	random numbers, seed 2026, year 1	t above 1.645		
+3	result	2026-12-24 17:39:58Z				pass	Sharpe 2.07
+4	plan	2026-12-24 17:39:58Z	Noise strategy 18, confirmation	random numbers, seed 2026, year 2, never looked at before	t above 1.645		
+4	result	2026-12-24 17:39:58Z				fail	Sharpe -1.91
