@@ -33,6 +33,15 @@ year-1 passes that pass again   0 of 5
 
 Nothing is hidden in the program and nothing cheats. It is a hundred tries and the habit of looking at the best one. The seed is fixed, so you get the same numbers; change `2026` in the program and look at other years.
 
+Four more, each on random numbers only:
+
+```
+python3 demo/more_tries.py     how good pure luck looks after 1, 5, 20, 100 and 1000 tries
+python3 demo/tune.py           one idea, 100 settings: the best setting, and the same setting a year later
+python3 demo/needle.py         one good strategy among noise: how often it comes first
+python3 demo/bar.py            100 tries of noise, a loose and a strict bar: how often there is a false winner
+```
+
 ## Five rules
 
 1. **Write the test down first.** The idea in one sentence, the data and dates, and the pass mark. A pass mark chosen after the result is not a pass mark.
@@ -58,6 +67,7 @@ python3 tools/trials.py report trials.tsv
 | Path | What it is |
 |---|---|
 | `demo/lucky.py` | The demonstration on random numbers |
+| `demo/more_tries.py`, `demo/tune.py`, `demo/needle.py`, `demo/bar.py` | Four more: many tries, many settings, one good strategy among noise, two bars |
 | `tools/trials.py` | The ledger |
 | `templates/before-the-test.md` | One page to fill in before a test |
 | `examples/trials.tsv` | A small ledger, made from the demonstration |
